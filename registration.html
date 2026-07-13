@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: cadetblue;
+        }
+    
+        h1 {
+            background-color: rgb(30, 30, 128);
+            color: white;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            border-radius: 10px;
+        }
+    
+        input {
+            background-color: rgb(30, 30, 128);
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+        }
+    
+        p {
+            color: rgb(30, 30, 128);
+        }
+    </style>
+</head>
+<body>
+    <div align="center">
+        <div align="center" class="border">
+            <div class="header">
+                <h1 class="word">Register</h1>
+            </div>
+            <h2 class="word">
+                <form action="/registration" method="POST">
+                    <div class="msg">{{msg}}</div>
+                    <input id="username" name="username" type="text" placeholder="Enter your name" class="textbox"><br><br>
+                    <input id="password" name="password" type="text" placeholder="Enter your password"
+                        class="textbox"><br><br>
+                    <input type="submit" value="signin" class="btn"><br><br>
+                </form>
+            </h2>
+            <p class="bottom">Alreagy have an account?
+                <a class="bottom" href="login.html">Log-in here</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
